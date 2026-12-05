@@ -74,8 +74,8 @@ Instructor approved the [spring semester sequence](Culinary_1/Spring_2027_Semest
 
 | Week/day | Confirmed work |
 |---|---|
-| Week 17 Monday | Small-batch Korean Beef Bowl practice for the faculty-meal final. Use the existing Bistro recipe. Path 3/4 may complete limited advance mise for Tuesday, with proper storage/labels. This is not production for 200. |
-| Week 17 Tuesday | Chicken Alfredo with penne: actual composed-plate cooking lab. Read/plan, coordinate chicken, pasta and sauce, verify chicken doneness and raw/clean separation, plate, evaluate and reset. The source file’s leftover scenario/discussion text is an editing error and is corrected in the delivery. |
+| Week 17 Monday | **Superseded.** Small-batch Korean Beef Bowl practice for the faculty-meal final was the earlier plan. See [December 5 Week 17 update](#week-17-update--december-5-2026). |
+| Week 17 Tuesday | Chicken Alfredo with penne remains the Culinary 1 lesson. The earlier lab delivery assumed the instructor would be present. See [December 5 Week 17 update](#week-17-update--december-5-2026) for the coverage decision. |
 | Week 17 Wednesday | Independent original Week 1 pancake lab: students retrieve, measure, mix, cook, plate and reset using the original recipe and established supports. |
 | Week 17 Thursday | Normal Bistro Prep; do not convert this day to faculty-meal rehearsal. |
 | Week 17 Friday | Final regular Bistro Service, closing and reflection. |
@@ -85,6 +85,17 @@ Instructor approved the [spring semester sequence](Culinary_1/Spring_2027_Semest
 | Week 18 Thursday | Reflection, program survey and class party under instructor direction. |
 | Week 18 Friday | Shortened, low-attendance flexible close; no essential new learning depends on attendance. |
 
-**Week 17 Mon–Wed block lengths:** Path 1/2: 95 / 105 / 70 minutes. Path 3/4: 95 / 70 / 105 minutes. Tuesday Path 3/4 uses verified Monday mise where needed; Wednesday Path 1/2 protects one complete smaller pancake cycle. Both sections protect safe work and full reset.
+**Week 17 Mon–Wed block lengths:** Path 1/2: 95 / 105 / 70 minutes. Path 3/4: 95 / 70 / 105 minutes. If the Tuesday lab is authorized, Path 3/4 uses verified mise where needed. Wednesday Path 1/2 protects one complete smaller pancake cycle. Both sections protect safe work and full reset.
 
 **Faculty meal build:** two designated 4-oz rice scoops and one designated 4-oz beef scoop for beef bowls, with cucumber/carrot components, scallions, sesame and gochujang. Scoop designations are tool sizes, not verified food weights. Use the approved broccoli recipe/build for vegetarian bowls; do not invent a broccoli portion. No student release, volunteer roster, ingredient order, safe cooling capacity or new grading weights are authorized by this planning record.
+
+## Week 17 update — December 5, 2026
+
+**Source:** Instructor direction in Week 17 planning on December 5. This is a one-week operating adjustment.
+
+| When | Scope | Status | Instruction / next action |
+|---|---|---|---|
+| Mon Dec 7 | Culinary 1 and Culinary 2 | Korean Beef Bowl practice removed | Select a replacement Monday lesson for Culinary 1. A classroom day for Culinary 2 is under consideration. Keep the Week 18 faculty meal on its existing schedule. |
+| Tue Dec 8 | Culinary program | Instructor absence confirmed | Confirm Tuesday coverage and kitchen authorization before allowing any lab. Culinary 2 Tuesday instruction requires a substitute-compatible plan. |
+| Tue Dec 8 | Culinary 1 | Chicken Alfredo with penne retained as the lesson topic | Use the existing approved chicken Alfredo recipe if the instructor confirms the formula and authorizes a qualified adult to run the lab. Classroom recipe sequencing and troubleshooting are the working fallback when lab coverage is unconfirmed. |
+| Wed Dec 9 | Culinary 1 | Original pancake lab confirmed | Use the [Week 1 group recipe](Culinary_1/Week_01_2026/Student_Materials/Day_03_Pancake_Recipe_Reading_and_Preparation.md) and preserve an independent full work cycle and reset. |
