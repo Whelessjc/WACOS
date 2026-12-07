@@ -95,7 +95,15 @@ Instructor approved the [spring semester sequence](Culinary_1/Spring_2027_Semest
 
 | When | Scope | Status | Instruction / next action |
 |---|---|---|---|
-| Mon Dec 7 | Culinary 1 and Culinary 2 | Korean Beef Bowl practice removed | Select a replacement Monday lesson for Culinary 1. A classroom day for Culinary 2 is under consideration. Keep the Week 18 faculty meal on its existing schedule. |
+| Mon Dec 7 | Culinary 1 and Culinary 2 | Korean Beef Bowl practice removed | Select a replacement Monday lesson for Culinary 1. Culinary 2 classroom planning is superseded by the [December 7 CKC launch](#culinary-2-ckc-launch--december-7-2026). Keep the Week 18 faculty meal on its existing schedule. |
 | Tue Dec 8 | Culinary program | Instructor absence confirmed | Confirm Tuesday coverage and kitchen authorization before allowing any lab. Culinary 2 Tuesday instruction requires a substitute-compatible plan. |
 | Tue Dec 8 | Culinary 1 | Chicken Alfredo with penne retained as the lesson topic | Use the existing approved chicken Alfredo recipe if the instructor confirms the formula and authorizes a qualified adult to run the lab. Classroom recipe sequencing and troubleshooting are the working fallback when lab coverage is unconfirmed. |
 | Wed Dec 9 | Culinary 1 | Original pancake lab confirmed | Use the [Week 1 group recipe](Culinary_1/Week_01_2026/Student_Materials/Day_03_Pancake_Recipe_Reading_and_Preparation.md) and preserve an independent full work cycle and reset. |
+
+## Culinary 2 CKC launch — December 7, 2026
+
+| When | Scope | Status | Instruction / next action |
+|---|---|---|---|
+| Weeks 17–18 | Current fall Culinary 2 cohort | Instructor-confirmed pivot to start CKC; implementation details pending | Begin the [AHLEI START Certified Kitchen Cook online course](https://shopahlei.servsafebrands.com/start-kitchen-cook-online-course-and-exam) (SKU 51-515-13-53-10-04-EN). This supersedes the prior draft Week 17 shrimp-and-grits pickup plan and tasting trial. Use a classroom-compatible opening, including Tuesday during instructor absence. Confirm roster, course access and the provider's actual course sequence before assigning online work. If access is pending, use CKC-aligned classroom practice. Connect the work to Week 17 Bistro and Week 18 deep clean and faculty meal. Confirm exam timing separately. |
+
+**Source:** Instructor direction December 7. This is a current-cohort instructional pivot within the existing CKC credential pathway.
