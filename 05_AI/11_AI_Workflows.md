@@ -27,7 +27,7 @@ Follow the [Standardized Artifact Reliability requirements](../00_Core/WACOS_AI_
 
 Use the [Project setup and replacement instructions](README.md#chatgpt-project-knowledge). Upload only current, relevant sources; historical intake packages are evidence, not active standards. Keep Project instructions short and retrieve detailed standards when needed.
 
-For Prototype E teaching guides, perform source verification, the operational desk-check and artifact validation outside the printed guide. Keep working recipe/task/SOP references and day-specific decisions where the adult uses them. Use the current [Weekly Teaching Guide Standard](../09_Workflows/Daily_Teaching_Guide_Standard.md) for preparation, instruction, execution, individual evidence, safe stop and resumption. Create or link the matching student-facing **Lab Notes** in the same build for each meaningful practical lab; review both together.
+For Prototype E teaching guides, perform source verification, the operational desk-check and artifact validation outside the printed guide. Keep working recipe/task/SOP references and day-specific decisions where the adult uses them. Use the current [Weekly Teaching Guide Standard](../09_Workflows/Daily_Teaching_Guide_Standard.md) for preparation, instruction, execution, individual evidence, safe stop and resumption. Create or link the matching student-facing **Lab Notes** in the same build for each meaningful practical lab; review both together. Deliver the notes as a separate editable Word handout with a short lab vocabulary section for use in the daily agenda.
 
 ## Guardrails
 - Do not give students unreviewed food safety instructions.

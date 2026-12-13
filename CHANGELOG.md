@@ -2,6 +2,7 @@
 
 - Adopted **Lab Notes** as the student-facing companion for meaningful practical labs in both culinary courses. Create the notes in the same build as the DTG and review them together.
 - Added the requirement and a reusable outline to Prototype E. Connected the notes to existing makeup and observation procedures.
+- Adopted the approved roasting handout’s format for future Lab Notes: separate editable Word copy, readable spacing and brief lab-specific vocabulary for the daily agenda.
 
 ## 2026-12-13 — Revise Prototype E for Operational Use
 

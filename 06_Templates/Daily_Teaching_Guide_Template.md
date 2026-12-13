@@ -18,9 +18,10 @@ Create the student-facing **Lab Notes** in the same build as each meaningful pra
 - **I can** — State the practical target in student language.
 - **Know, do and decide** — Condense the daily Knowledge, Skill and Professional Thinking.
 - **What to look for** — Give the relevant observable or measured quality cues, key safety/authorization cues, and the part of reset students own.
+- **Vocabulary** — Define a few terms students need to perform the work or explain what they observed. Use short, student-friendly definitions tied to the lab.
 - **If you missed the lab** — State what the student should be ready to explain or show, refer to the existing makeup process where applicable, and name an appropriate next supervised opportunity if known.
 
-Use the student activity layout in the [Document Design Standard](../09_Workflows/Document_Design_Standard.md). Keep it concise and usable as a reference. Check it against the daily guide before delivery and leave student use to instructor review.
+Use the student activity layout in the [Document Design Standard](../09_Workflows/Document_Design_Standard.md). Deliver it as a separate editable Word document so the instructor can upload or link it in the daily agenda. Use comfortable line and paragraph spacing and distinguish sections clearly. Aim for one readable page when practical. Check it against the daily guide before delivery and leave student use to instructor review.
 
 ## Weekly Overview — Page 1
 

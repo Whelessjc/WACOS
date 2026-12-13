@@ -225,7 +225,7 @@ Use the revised **Prototype E** for Culinary 1 and Culinary 2: one weekly overvi
 
 Daily pages show a Learning Target with Knowledge, Skill and Professional Thinking; the applicable working reference and setup/start decision; a recipe-to-action or equivalent task check with a cue and correction; Core/Flexible Learning with individual evidence; and safe stop/reset and continuation notes. Include key terms, micro-skills and supporting notes where useful. Keep routine verification outside the guide.
 
-Build student-facing **Lab Notes** alongside the DTG for each meaningful practical lab. Pull the target, work, cues and recovery prompt from the same daily page and reference. Reuse matching notes for a repeat.
+Build student-facing **Lab Notes** alongside the DTG for each meaningful practical lab. Pull the target, work, cues and recovery prompt from the same daily page and reference. Add a short Vocabulary section with student-friendly definitions. Deliver the notes as a separate editable Word document for the daily agenda. Reuse matching notes for a repeat.
 
 Use Arial, US Letter portrait, 0.5-inch margins, 20 pt titles, 13 pt blue headings (`#366091`), 12 pt body/subtitle, and 11 pt supporting notes. Balance spacing/type to fill the printable area; start each actual instructional day with an explicit page break and verify the rendered layout. Preserve Core/Flexible Learning, supporting systems, safety/authorization gates, individual evidence, and section continuation. Do not turn every micro-skill into paperwork. Follow the current DTG standard, template, and design guidance.
 

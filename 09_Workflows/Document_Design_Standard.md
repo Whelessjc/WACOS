@@ -153,6 +153,10 @@ Common structure:
 - Work Area / Response Space
 - When You Finish
 
+### Lab Notes
+
+Use the student activity design for Lab Notes. Give the main sections clear spacing and use comfortable line and paragraph spacing throughout. Keep the short Vocabulary section easy to scan, with bold terms and plain-language definitions. Aim for one readable page when practical. Use the [Prototype E Lab Notes outline](../06_Templates/Daily_Teaching_Guide_Template.md#lab-notes--prepare-with-the-daily-guide).
+
 ### Stations / Round Robin
 
 Common structure:

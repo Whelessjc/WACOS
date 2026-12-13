@@ -5,7 +5,7 @@ Centralize unresolved conflicts, instructor-review decisions, and source tension
 
 ## December 13, 2026 — Lab Notes With the DTG
 
-**Instructor directed adoption and publication.** Use **Lab Notes** as the student-facing name for the former Lab Learning Brief. For both courses, build the notes concurrently with a new or materially revised DTG for each meaningful practical lab. Derive them from the same daily page and recipe or task reference. Reuse an aligned note for a repeat. The notes support preparation, reference and missed-learning recovery through existing procedures. Use the [guide standard](../09_Workflows/Daily_Teaching_Guide_Standard.md#lab-notes--student-companion) and [template](../06_Templates/Daily_Teaching_Guide_Template.md#lab-notes--prepare-with-the-daily-guide).
+**Instructor directed adoption and publication.** Use **Lab Notes** as the student-facing name for the former Lab Learning Brief. For both courses, build the notes concurrently with a new or materially revised DTG for each meaningful practical lab. Derive them from the same daily page and recipe or task reference. Reuse an aligned note for a repeat. Following the instructor’s approval of the roasting example, deliver Lab Notes as a separate editable Word handout for the daily agenda, with readable spacing and a short Vocabulary section. The notes support preparation, reference and missed-learning recovery through existing procedures. Use the [guide standard](../09_Workflows/Daily_Teaching_Guide_Standard.md#lab-notes--student-companion) and [template](../06_Templates/Daily_Teaching_Guide_Template.md#lab-notes--prepare-with-the-daily-guide).
 
 ## December 13, 2026 — Prototype E Operational Revision
 
