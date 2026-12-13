@@ -2,7 +2,7 @@
 
 **Status:** Instructor-facing WACOS operating standard
 **Adopted:** July 24, 2026
-**Last revised:** December 13, 2026 (operational revision and flexible daily page length)
+**Last revised:** December 13, 2026 (operational revision, flexible daily page length and concurrent Lab Notes)
 
 ## Current-state preflight — adopted October 28, 2026
 
@@ -38,6 +38,14 @@ Use these daily elements in order:
 The October 25 catch-up removes the separate Watch For, If There Is Extra Time, and Whiteboard Retrieve blocks. Required checks remain embedded in Teach / Show and Students Do. Core Learning and Flexible Learning remain identifiable within Students Do, with a safe stopping point and section continuation. Do not restore removed blocks merely to reproduce an older template.
 
 Essential questions, predictable student questions, and instructional context remain available in the relevant daily sections when useful. Put necessary materials, preparation, safety checks, and unusual adult assignments in Before Class — Set Up, Teach / Show, Students Do, or an existing compact Supporting Note as appropriate. Omit sections that serve no instructional or operational purpose, and keep the source-verification and validation record outside the printed guide. The reduced visual structure does not remove the learning or safety requirements.
+
+### Lab Notes — Student Companion
+
+When building or materially revising a DTG for Culinary 1 or Culinary 2, produce the student-facing **Lab Notes** at the same time for each meaningful practical lab in that guide. Derive the notes from the same daily Learning Target, Teach / Show, Core Learning, and Clean Stop. Use the same named recipe or task reference. Review both together before delivery, and update the Lab Notes when the underlying learning target, method, quality cue or safety direction changes.
+
+Keep the notes to one readable page when practical. Name the technique and target, what students should understand and do, one decision they own, the quality and safety cues, and what to explain or show after an absence. Link or name the approved recipe where relevant. For a repeated lab, reuse existing notes when they still match and identify the changed application or cue when needed. Orientation, discussions and routine prep/service need a separate page only when they include a meaningful practical lab with a distinct learning target.
+
+Use the notes for preparation, reference and missed-learning recovery alongside the standing [assessment and makeup procedures](../03_Assessment/06_Assessment_System.md). Keep the existing form, alternate learning and return-to-work procedures in place. An explanation or practice plan can show understanding. Record physical competence after direct observation in an instructor-approved practical opportunity. Apply existing accommodations and authorization. Instructor review precedes student use.
 
 ### Print and Readability
 

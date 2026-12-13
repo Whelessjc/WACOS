@@ -3,6 +3,10 @@
 ## Purpose
 Centralize unresolved conflicts, instructor-review decisions, and source tensions so current WACOS documents stay aligned.
 
+## December 13, 2026 — Lab Notes With the DTG
+
+**Instructor directed adoption and publication.** Use **Lab Notes** as the student-facing name for the former Lab Learning Brief. For both courses, build the notes concurrently with a new or materially revised DTG for each meaningful practical lab. Derive them from the same daily page and recipe or task reference. Reuse an aligned note for a repeat. The notes support preparation, reference and missed-learning recovery through existing procedures. Use the [guide standard](../09_Workflows/Daily_Teaching_Guide_Standard.md#lab-notes--student-companion) and [template](../06_Templates/Daily_Teaching_Guide_Template.md#lab-notes--prepare-with-the-daily-guide).
+
 ## December 13, 2026 — Prototype E Operational Revision
 
 **Instructor approved for publication.** Preserve the overview and Prototype E’s learning structure for Culinary 1 and Culinary 2. Start each actual instructional day on its own page; use a labeled continuation or named companion when necessary. Capture the exact working reference, feasible setup and start/authorization decision, useful demonstration and quality cue, individual evidence, safe stop and first next action. Combine redundant overview content and use extra headings only when helpful. Validate the adult’s ability to run and resume the lesson outside the printed guide. The Culinary 1 Week 1 example informed instructor approval; actual timing, griddle capacity and class delivery remain operating checks. See the [current standard](../09_Workflows/Daily_Teaching_Guide_Standard.md) and [Week 1 example](../01_Curriculum/Culinary_1/Week_01_2026/Culinary_1_Week_1_Teaching_Guide.md#spring-week-1-operational-example).

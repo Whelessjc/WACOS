@@ -10,6 +10,18 @@ Dense pages require concise wording and references to governing recipes/SOPs, wh
 
 See the [standard](../09_Workflows/Daily_Teaching_Guide_Standard.md) and [design guidance](../09_Workflows/Document_Design_Standard.md).
 
+## Lab Notes — Prepare With the Daily Guide
+
+Create the student-facing **Lab Notes** in the same build as each meaningful practical lab. Use the daily DTG and its approved recipe or task reference. Reuse a current note for a repeat when the target and cues still match.
+
+- **Lab name and technique** — Identify the work and link or name the approved recipe or task reference.
+- **I can** — State the practical target in student language.
+- **Know, do and decide** — Condense the daily Knowledge, Skill and Professional Thinking.
+- **What to look for** — Give the relevant observable or measured quality cues, key safety/authorization cues, and the part of reset students own.
+- **If you missed the lab** — State what the student should be ready to explain or show, refer to the existing makeup process where applicable, and name an appropriate next supervised opportunity if known.
+
+Use the student activity layout in the [Document Design Standard](../09_Workflows/Document_Design_Standard.md). Keep it concise and usable as a reference. Check it against the daily guide before delivery and leave student use to instructor review.
+
 ## Weekly Overview — Page 1
 
 **Centered title:** Culinary [course] — Week [number] Teaching Guide

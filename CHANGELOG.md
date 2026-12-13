@@ -1,3 +1,8 @@
+## 2026-12-13 — Build Lab Notes Alongside the DTG
+
+- Adopted **Lab Notes** as the student-facing companion for meaningful practical labs in both culinary courses. Create the notes in the same build as the DTG and review them together.
+- Added the requirement and a reusable outline to Prototype E. Connected the notes to existing makeup and observation procedures.
+
 ## 2026-12-13 — Revise Prototype E for Operational Use
 
 - Adopted a one-page daily default with a labeled continuation or named companion where needed.
