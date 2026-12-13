@@ -1,3 +1,9 @@
+## 2026-12-13 — Revise Prototype E for Operational Use
+
+- Adopted a one-page daily default with a labeled continuation or named companion where needed.
+- Aligned the standard, template, design and authoring guidance with practical setup, authority, demonstration, individual evidence, safe stopping and resumption.
+- Recorded the approved Culinary 1 Week 1 example in its canonical curriculum source and spring resource inventory. The example was rendered and inspected; field use depends on actual block length, capacity and authorization.
+
 ## 2026-11-10 — Adopt Bistro Performance Rubric and Grading Calculator
 
 ### Approved Program Decision

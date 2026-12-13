@@ -1,10 +1,10 @@
 # Weekly Teaching Guide — Prototype E
 
-> Sole active weekly teaching-guide format: Prototype E, adopted October 3 and revised October 26, 2026. Instructor/Teaching Assistant working format. Use one weekly overview page, then one separate full page for each instructional day. A normal Monday-Friday guide is six pages. Use week/day identifiers without calendar dates. Follow the learning sequence, adjust to the available block, and record where each section stops. Student-facing materials require instructor review before use.
+> Sole active weekly teaching-guide format: Prototype E, adopted October 3 and operationally revised December 13, 2026. Use one weekly overview and start each instructional day on its own working page. One page per day is the default. Use a labeled continuation or named current companion when essential detail needs more space. Put the start decision, first student action and stop rule on the primary page. Use week/day identifiers without dates.
 
 ## Print Setup
 
-US Letter portrait; 0.5-inch margins; Arial; black text; blue headings (`#366091`). Use 20 pt bold centered titles, 13 pt bold section headings, 12 pt body/subtitle, and 11 pt supporting notes. Single line spacing; balance paragraph/section spacing to fill the printable area. Increase spacing or type on shorter pages as useful. For both courses, leave out routine adult-role and source/preparation administration on the overview; do not add replacement sections or filler. Perform source verification and artifact validation outside the printed guide. Use an explicit page break before each daily title. Keep headings with their content; retain usable note-writing space. Render and inspect every page.
+US Letter portrait; 0.5-inch margins; Arial; black text; blue headings (`#366091`). Use 20 pt bold centered titles, 13 pt bold section headings, 12 pt body/subtitle, and 11 pt supporting notes. Single line spacing; balance paragraph/section spacing to fill the printable area. Increase spacing or type on shorter pages as useful. For both courses, leave out routine adult-role and source/preparation administration on the overview; do not add replacement sections or filler. Perform source verification, the operational desk-check, and artifact validation outside the printed guide. Relevant recipe, task card or SOP links belong with the work. Use an explicit page break before each daily title. Keep headings with their content; retain usable note-writing space. Render and inspect every page.
 
 Dense pages require concise wording and references to governing recipes/SOPs, while preserving essential learning, safety, and authorization. Do not shrink body text to force a fit.
 
@@ -33,7 +33,7 @@ Day labels are likely starting points. Continue into the next logical learning w
 
 ### Culinary Understanding This Week
 
-In one or two student-friendly sentences, identify the concepts students should understand across the week's changing recipes (for example, how to recognize browning, why reduction changes a sauce, or how ingredient functions affect texture). This is an instructional focus, not another worksheet or grade.
+In one or two student-friendly sentences, identify the concepts students should understand across the week's changing recipes (for example, how to recognize browning, why reduction changes a sauce, or how ingredient functions affect texture). Combine this and the Weekly Anchor when they express the same learning. Show how the technique and expected independence progress.
 
 ### New Vocabulary / Professional Language
 
@@ -57,31 +57,31 @@ State shared systems once: Notebook. Pen. Plan., current readiness, communicatio
 - **Knowledge:**
 - **Skill:**
 - **Professional Thinking:**
-- **Key Terms:**
+- **Key Terms:** Include when useful to the day’s work.
 
 ### Before Class — Set Up
 
-Necessary day-specific materials, preparation, safety checks, and required authorization. Include unusual adult assignments here when needed, or within the relevant daily working section.
+Name the applicable approved recipe/build/task card/SOP and its location. List the minimum practical staging details: group output or batch, mise and capacity, start/authorization check, and unusual adult coverage when needed. If time, coverage or authorization could block production, state the branch to use before starting.
 
 ### Teach / Show
 
 **Recipe-to-action check:** Select one or two meaningful directions from the actual recipe. Ask students what the verb means, what action it requires, and what visible, audible, aromatic, tactile or measured cue tells them it is working or complete. Teach unfamiliar or safety-critical steps before work. Keep this brief and oral/practical; do not add a routine worksheet.
 
-Teach only what is new, unsafe, misunderstood, or needed for the work. Embed likely errors and essential safety, quality, and understanding checks here.
+For recipe-free work, use a plan-to-action or task-to-action check. Model unfamiliar or safety-critical work and show one correction or response when the cue is off.
 
 ### Students Do
 
-**Core Learning:** essential work and individual evidence, including opening, immediate plan, and safety/authorization gates. Make individual evidence observable: can the student explain the instruction, carry it out safely, notice a result, and adjust or request help appropriately? Distinguish coached execution from independent transfer; do not infer knowledge from a finished group dish.
+**Core Learning:** essential work and individual evidence, including the first student move, key sequence, individual evidence, and station ownership through reset. Make individual evidence observable: can the student explain the instruction, carry it out safely, notice a result, and adjust or request help appropriately? Distinguish coached execution from independent transfer; do not infer knowledge from a finished group dish.
 
 **Flexible Learning / adjustment:** useful continuation when ready, what may move if time is lost, and the clean stopping point. Keep this within Students Do.
 
-### Micro-Skills / If They Come Up
+### Micro-Skills / If They Come Up — Only When Useful
 
 Expected just-in-time micro-skills and useful refinements. Keep these compact rather than making every micro-skill a separate objective, worksheet, or grade.
 
 ### Clean Stop
 
-- **Finish:** logical stop point; secure/store/label, handoff, clean/reset, and release as required by current procedures.
+- **Finish:** cutoff when consequential, acceptable completion or paused stage, product disposition, applicable handoff, shutdown and verified reset.
 - **Exit:** concise student-language reflection or evidence prompt (for example, "What did the recipe ask you to do, and what told you it worked?"). Keep it short; no automatic written response.
 
 ### Supporting Note — Only When Useful
@@ -90,10 +90,4 @@ Predictable student question/confirmed answer, essential question, instructor co
 
 ### Notes for Next Time
 
-Reserve writing space for:
-
-- What worked / adjust:
-- Section/path stop / next move:
-- Micro-skills revealed / keep product-specific or review for future guidance:
-
-Capture newly revealed micro-skills without automatically creating new mastery requirements. Promote recurring or safety-critical guidance through the WACOS Update Workflow.
+Leave compact writing space for what worked or needs adjustment, where each section actually stopped and its first next action, and any micro-skill worth revisiting. Include the product location, quantity or receiving adult only when needed for a handoff.

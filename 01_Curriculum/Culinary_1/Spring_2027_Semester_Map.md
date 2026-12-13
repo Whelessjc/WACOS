@@ -43,6 +43,6 @@ May 17–21 is the expected final student-attendance week: reflection, breakdown
 
 ## Implementation and resources
 
-Use [Prototype E](../../06_Templates/Daily_Teaching_Guide_Template.md), [guide standard](../../09_Workflows/Daily_Teaching_Guide_Standard.md), current document design and recipe standards. Overview plus a separate full page per actual instructional day; no invented closure-day lessons. Six reusable reference documents and full week-local recipe copies support repeated useful work. See the [resource inventory](Spring_2027_Resource_Inventory.md) for review status and dependencies.
+Use [Prototype E](../../06_Templates/Daily_Teaching_Guide_Template.md), [guide standard](../../09_Workflows/Daily_Teaching_Guide_Standard.md), current document design and recipe standards. Use one overview and start each actual instructional day on its own working page. The current standard permits a labeled continuation or named companion when essential detail needs more space. Six reusable reference documents and full week-local recipe copies support repeated useful work. See the [resource inventory](Spring_2027_Resource_Inventory.md) for review status and dependencies.
 
 Maintain current grading, Food Handler timeline and equipment/safety gates. No student-private records belong here. The map does not establish actual future lesson completion.

@@ -66,6 +66,16 @@
 - **Instructor:** controls access, safety, equipment and heat authorization, demonstrations, food-distribution decisions, and final reset.
 - **TA:** learns names, monitors assigned zones, prompts recipe reading and routines, supports dish/reset flow, and reports evidence; the TA does not independently authorize equipment.
 
+## Spring Week 1 operational example
+
+The instructor approved this example of the [December 13 Prototype E revision](../../../09_Workflows/Daily_Teaching_Guide_Standard.md#adopted-format--prototype-e). Use the [spring semester map](../Spring_2027_Semester_Map.md) for the teaching days. This example does not record completed spring instruction.
+
+- **Tuesday:** Locate the hand sink, dish area, workstations and instructor-confirmed exits/emergency information. Have each student show one safe route or tool return.
+- **Wednesday:** Rehearse Kitchen Mode, Notebook. Pen. Plan., handwashing, dish routing and one complete reset. Begin Food Handler access.
+- **Thursday:** Use the [approved pancake recipe](Student_Materials/Day_03_Pancake_Recipe_Reading_and_Preparation.md). Each student demonstrates a measure or scoop choice. Keep the group’s marked copy at the designated pickup point and record any first-use check still needed.
+- **Friday:** Verify heat authorization, group batch size and griddle throughput for the actual class block. Model barely combined batter, the scoop and the flip cue. Observe one individual measuring, portioning or doneness decision and record the actual group yield. Stop cooking at least 15 minutes before the bell. If the batch cannot finish safely, use an instructor-approved smaller scope or rehearse with heat off. Record unobserved cooking for the next supervised opportunity and verify the full reset.
+- Record where Paths 1/2 and 3/4 actually stopped and the first next action. Product use, equipment access and release remain instructor decisions.
+
 ## Section Continuation and Future Revision
 
 | Section/path | Stopped after | Next move / reteach |

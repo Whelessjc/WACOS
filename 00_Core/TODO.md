@@ -50,7 +50,7 @@ Delay the planned knife-skills opening rather than layering new technical conten
 
 ### Adopted Teaching Guide — Ongoing Refinement
 
-- Prototype E is adopted; retain the weekly overview and separate daily pages. October 25 removes separate Watch For, If There Is Extra Time, and Whiteboard Retrieve blocks while keeping checks and Core/Flexible Learning embedded.
+- Prototype E is adopted. Follow the [current guide standard](../09_Workflows/Daily_Teaching_Guide_Standard.md) for the weekly overview, daily working pages, optional labeled continuation and embedded checks.
 - Continue **BUILD → PRINT → TEACH → MARK UP → TA FEEDBACK → REVISE** as improvement of the adopted format, not an undecided Prototype D pilot.
 
 ### Paperwork / Adult Workflow Development

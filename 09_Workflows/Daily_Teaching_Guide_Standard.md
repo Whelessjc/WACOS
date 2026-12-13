@@ -2,7 +2,7 @@
 
 **Status:** Instructor-facing WACOS operating standard
 **Adopted:** July 24, 2026
-**Last revised:** November 1, 2026 (overview simplification; comprehension revision approved October 26)
+**Last revised:** December 13, 2026 (operational revision and flexible daily page length)
 
 ## Current-state preflight — adopted October 28, 2026
 
@@ -10,48 +10,44 @@ Before preparing or answering questions about a **current** lesson, next week, c
 
 ## Adopted Format — Prototype E
 
-**Adopted:** October 3, 2026. Prototype E is the sole active weekly teaching-guide presentation for Culinary 1 and Culinary 2, with the October 26 comprehension revision. Earlier prototypes and older generated guides are historical/supporting sources, not alternative presentation standards.
+**Adopted:** October 3, 2026. Prototype E remains the sole active weekly teaching-guide format for Culinary 1 and Culinary 2. The December 13 operational revision builds on the October 26 comprehension and November 1 overview revisions.
 
 ### Culinary Comprehension Addition — Approved October 26, 2026
 
-Applies to Culinary 1 and Culinary 2 within Prototype E; no additional grading category, mandatory worksheet, or new standalone block for every micro-skill. The weekly overview states **Culinary Understanding This Week** in one or two student-friendly sentences: the transferable principles the recipes will make visible. The daily **Learning Target** begins with a concise **I can...** statement, followed by Knowledge, Skill and Professional Thinking. Within **Teach / Show**, use a brief **recipe-to-action check**: students interpret one or two meaningful recipe verbs, identify the action they require, and name relevant sensory or measured completion cues. Within **Students Do**, observe whether an individual can explain, perform, evaluate, and transfer with appropriate independence; distinguish prompted work from demonstrated understanding. **Clean Stop / Exit** uses a brief oral or practical reflection in student language. Do not require writing unless it serves the learning. These additions fit existing headings, preserve Core/Flexible Learning, safety and authorization, and avoid turning the DTG into a script.
+Applies to Culinary 1 and Culinary 2 within Prototype E; no additional grading category, mandatory worksheet, or new standalone block for every micro-skill. The weekly overview states the transferable culinary understanding in one or two student-friendly sentences. It may share the Weekly Anchor block when the same principle drives the week. The daily **Learning Target** begins with a concise **I can...** statement, followed by Knowledge, Skill and Professional Thinking. Within **Teach / Show**, use a brief **recipe-to-action check**: students interpret one or two meaningful recipe verbs, identify the action they require, and name relevant sensory or measured completion cues. Where there is no recipe, use the equivalent plan-to-action or task-to-action check. Within **Students Do**, observe whether an individual can explain, perform, evaluate, and transfer with appropriate independence; distinguish prompted work from demonstrated understanding. **Clean Stop / Exit** uses a brief oral or practical reflection in student language. Do not require writing unless it serves the learning. These additions fit existing headings, preserve Core/Flexible Learning, safety and authorization, and avoid turning the DTG into a script.
 
 ### Weekly Overview — Page 1
 
-Begin each weekly guide with one overview page containing course, unit, week, Weekly Anchor, Week at a Glance, Culinary Understanding This Week, New Vocabulary / Professional Language, and shared program fundamentals. State the Weekly Anchor here rather than repeating it on every daily page.
+Begin each weekly guide with one overview page containing course, unit, week, Weekly Anchor, Week at a Glance, transferable culinary understanding, useful new professional language, and shared program fundamentals. Show how the technique or student responsibility develops across the week. Combine the anchor and understanding when they repeat. Keep routine fundamentals on the overview.
 
 For both Culinary 1 and Culinary 2, omit the routine Shared Adult Roles and Supporting Preparation / Governing Sources sections. Do not replace them with new sections or filler; use the space for readable type and balanced spacing. Source verification and artifact validation remain in the AI workflow and are not printed as administrative information in the guide. Keep necessary day-specific materials, preparation, safety checks, and unusual adult assignments within the relevant daily working sections.
 
 ### Daily Working Pages
 
-Give each instructional day its own full page, with an explicit page break before the centered day/lesson title and course/week identifier. A normal five-day guide has six pages including the overview.
+Start each actual instructional day on its own page, with a centered day/lesson title and course/week identifier. One working page per day is the default. Use a clearly labeled continuation page or a named, accessible operating companion when essential information cannot fit legibly. Keep the start decision, first student action and stop rule on the primary page. Closure days need no working page.
 
 Use these daily elements in order:
 
-1. **Learning Target** — student-language "I can" statement followed by the established Knowledge, Skill and Professional Thinking
-2. Compact **Knowledge / Skill / Professional Thinking**
-3. **Key Terms** — teach language in context, not an automatic vocabulary worksheet
-4. **Before Class — Set Up**
-5. **Teach / Show** — essential instruction, likely errors, safety and quality checks.
-6. **Students Do** — opening/readiness, Core Learning, individual evidence, and a compact Flexible Learning/time-lost adjustment within the same section.
-7. **Micro-Skills / If They Come Up**
-8. **Clean Stop** — finish/secure/reset requirements and an exit reflection.
-9. Compact **Supporting Note** only when useful; unusual day-specific adult assignments only when needed for the work.
-10. **Notes for Next Time** — writing space for adjustments, section stop/next move, and micro-skills revealed.
+1. **Learning Target** — student-language “I can” statement, with distinct Knowledge, Skill and Professional Thinking. Include key terms when they help students do the work.
+2. **Before Class — Set Up** — for meaningful practical work, identify the exact approved recipe, build, task card or SOP and where it is available. Include the minimum operational details the adult needs: group batch/output and staged mise, relevant equipment capacity, the authorization/start decision, and the decision owner for unusual coverage. Put the short-block or no-heat branch where the adult can choose it before work starts when time or authorization is consequential.
+3. **Teach / Show** — demonstrate the unfamiliar or safety-critical action. Use a recipe, plan or task action with an observable or measured cue and a likely correction.
+4. **Students Do** — identify the opening move, key sequence, individual action/decision to observe, and station ownership through reset. Mark Core Learning and Flexible Learning, including what can move if time is lost. Embed useful micro-skills here or in Teach / Show. Use a separate micro-skill line only if it affects the work.
+5. **Clean Stop** — specify the cutoff when consequential, acceptable completion or safe paused stage, product disposition, applicable handoff, and verified shutdown/reset. Keep the brief oral or practical exit cue.
+6. **Notes for Next Time** — leave one compact place to capture what worked, each section’s actual stop and first next action, and any useful micro-skill. Add a supporting note only when it helps the adult run the lesson.
 
 The October 25 catch-up removes the separate Watch For, If There Is Extra Time, and Whiteboard Retrieve blocks. Required checks remain embedded in Teach / Show and Students Do. Core Learning and Flexible Learning remain identifiable within Students Do, with a safe stopping point and section continuation. Do not restore removed blocks merely to reproduce an older template.
 
-Essential questions, predictable student questions, and instructional context remain available in the relevant daily sections when useful. Put necessary materials, preparation, safety checks, and unusual adult assignments in Before Class — Set Up, Teach / Show, Students Do, or an existing compact Supporting Note as appropriate. Use N/A with a short explanation only when required daily content does not apply; do not add placeholders for removed overview sections. The reduced visual structure does not remove the learning or safety requirements.
+Essential questions, predictable student questions, and instructional context remain available in the relevant daily sections when useful. Put necessary materials, preparation, safety checks, and unusual adult assignments in Before Class — Set Up, Teach / Show, Students Do, or an existing compact Supporting Note as appropriate. Omit sections that serve no instructional or operational purpose, and keep the source-verification and validation record outside the printed guide. The reduced visual structure does not remove the learning or safety requirements.
 
 ### Print and Readability
 
-Use US Letter portrait, 0.5-inch margins, Arial, black text, and blue section headings (`#366091`). Prototype E uses 20 pt bold centered titles, 13 pt bold headings, 12 pt body/subtitle text, and 11 pt supporting notes. Use single line spacing and adjust paragraph/section spacing to fill the printable area evenly. Increase type or spacing where useful on shorter pages; keep each day's complete working guide on its own page.
+Use US Letter portrait, 0.5-inch margins, Arial, black text, and blue section headings (`#366091`). Prototype E uses 20 pt bold centered titles, 13 pt bold headings, 12 pt body/subtitle text, and 11 pt supporting notes. Use single line spacing and adjust paragraph/section spacing to fill the printable area evenly. Increase type or spacing where useful on shorter pages. Use explicit breaks and label any continuation by the day it belongs to.
 
 Do not solve a dense page by shrinking body text or omitting safety, authorization, or core learning. Tighten wording and refer to governing recipes/SOPs for detail. Keep headings with their content and reserve usable note-writing space. Render and inspect every page for clipping, overflow, blank pages, and unintended shared-day pages before delivery.
 
 Identify guides by instructional week and day, without calendar dates. Keep school-year date mapping and service-day schedules in their governing calendar/operating references.
 
-The instructor and Teaching Assistant use the same guide. Continue **BUILD → PRINT → TEACH → MARK UP → TA FEEDBACK → REVISE** as ongoing improvement of the adopted format.
+Before delivery, desk-check whether the intended adult can prepare, teach, supervise execution, observe individual learning, stop safely and resume. Test the actual block or explicitly identified planning model, the material references, the equipment and adult authorization, a quality cue, the evidence action and the resumption. Keep this check outside the guide. Instructor and Teaching Assistant use the same guide. Practical kitchen work under substitute coverage follows school procedures and the instructor-authorized coverage plan. Continue **BUILD → PRINT → TEACH → MARK UP → TA FEEDBACK → REVISE** as ongoing improvement of the adopted format.
 
 ## Purpose
 
@@ -66,7 +62,7 @@ Reusable teaching guides use instructional week/day or sequence identifiers with
 Every active weekly guide makes these items immediately visible:
 
 1. **Weekly destination:** course, week/unit, Weekly Anchor, and the ordered learning sequence.
-2. **New Vocabulary / Professional Language:** the limited set of new terms students are expected to encounter and begin using during the week.
+2. **Useful professional language:** the terms students need to do or communicate about the week’s work.
 3. **Opening and learning check:** identify what students need to begin; use a brief question, demonstration, or retrieval check when useful. No mandatory whiteboard block.
 4. **Show / Students do:** what the instructor demonstrates or explains and what students do next.
 5. **Must happen:** Core Learning plus required safety, shutdown, cleaning, and reset.
@@ -142,7 +138,7 @@ Weeks 1-4 are Monday-Friday instructional/readiness weeks. Do not impose the pos
 5. Record section continuation instead of building separate plans for each path.
 6. Review section alignment by Wednesday.
 7. Preserve Thursday prep and Friday service after Bistro launches, unless readiness, safety, or the calendar requires a change.
-8. Complete the micro-skill map for each planned daily/sequence block and capture newly revealed micro-skills during reflection.
+8. Embed relevant micro-skills in the daily instruction or work. Capture a newly revealed micro-skill only when it will affect a future lesson or safety guidance.
 
 ## Instructor Review
 

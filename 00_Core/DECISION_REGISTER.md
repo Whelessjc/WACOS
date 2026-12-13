@@ -3,6 +3,10 @@
 ## Purpose
 Centralize unresolved conflicts, instructor-review decisions, and source tensions so current WACOS documents stay aligned.
 
+## December 13, 2026 — Prototype E Operational Revision
+
+**Instructor approved for publication.** Preserve the overview and Prototype E’s learning structure for Culinary 1 and Culinary 2. Start each actual instructional day on its own page; use a labeled continuation or named companion when necessary. Capture the exact working reference, feasible setup and start/authorization decision, useful demonstration and quality cue, individual evidence, safe stop and first next action. Combine redundant overview content and use extra headings only when helpful. Validate the adult’s ability to run and resume the lesson outside the printed guide. The Culinary 1 Week 1 example informed instructor approval; actual timing, griddle capacity and class delivery remain operating checks. See the [current standard](../09_Workflows/Daily_Teaching_Guide_Standard.md) and [Week 1 example](../01_Curriculum/Culinary_1/Week_01_2026/Culinary_1_Week_1_Teaching_Guide.md#spring-week-1-operational-example).
+
 ## November 10, 2026 — Bistro Performance and Self Reflection
 
 **Instructor approved for implementation and publication.** One overall 0–5 performance score includes service/reset, plus separate self-reflection out of 10. Conversions: 5 = 100%, 4 = 90%, 3 = 75%, 2 = 50%, 1 = 25%, 0 = 0%. Individual service grade = (conversion × 0.90) + reflection points. Minimum passing performance is meaningful assigned work, response to coaching, and contribution to complete reset with appropriate support. **After clear directions, appropriate support, and an opportunity to improve, the student repeatedly disengages and leaves significant assigned responsibilities for others to complete.** Needing help alone is not failure. See the [decision](2026-11-10_Bistro_Performance_and_Self_Reflection.md) and [rubric/calculator](../03_Assessment/Tools/Bistro_Service_Performance_Rubric.md). The former three-component structure and earlier generated conversion/calculator are superseded. Remaining D001 items are explicitly preserved.

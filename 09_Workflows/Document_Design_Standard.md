@@ -112,23 +112,23 @@ Choose the structure that fits the work while applying the same typography, colo
 
 ### Daily Teaching Guide / Instructor Lesson
 
-Prototype E, adopted October 3 and revised October 26, 2026, is the sole active weekly teaching-guide format. Begin with one weekly overview page, followed by one separate full page for each instructional day. Put the Weekly Anchor, Week at a Glance, Culinary Understanding This Week, new professional language, and shared fundamentals on the overview. For Culinary 1 and Culinary 2, omit routine Shared Adult Roles and Supporting Preparation / Governing Sources sections. Do not add replacement sections or filler; use the available space to improve readability. Source verification and artifact validation stay in the AI workflow, outside the printed guide. Daily pages use this working family:
+Prototype E is the sole active weekly teaching-guide format. Start with a weekly overview, then begin each instructional day on its own page. One daily page is the default. Use a labeled continuation or named companion when essential details need more space. Include the Weekly Anchor, Week at a Glance, culinary understanding, useful professional language and shared fundamentals. The anchor and understanding may share a block. Keep routine adult-role and source-administration sections off the overview. Source verification and artifact validation stay outside the printed guide.
 
 - Learning Target in student-friendly "I can..." language
 - compact Knowledge / Skill / Professional Thinking
-- Key Terms
+- Key Terms when useful
 - Before Class — Set Up
 - Teach / Show
 - Students Do
-- Micro-Skills / If They Come Up
-- Embed safety, quality, and understanding checks within Teach / Show and Students Do. Include a brief recipe-to-action check (verb, required action, and sensory/measured cue) and individual evidence of explanation, execution and adjustment when applicable; do not add routine worksheets. The weekly overview names Culinary Understanding This Week.
+- Micro-Skills / If They Come Up when a separate line helps the work
+- Embed safety, quality, and understanding checks within Teach / Show and Students Do. Include a brief recipe-to-action or equivalent task check (action and sensory/measured cue) and individual evidence of explanation, execution and adjustment when applicable; do not add routine worksheets. The weekly overview names Culinary Understanding This Week.
 - Identify Core/Flexible Learning and time-lost adjustment within Students Do.
 - Clean Stop
 - Notes for Next Time
 
-Use a centered day/lesson title and course/week subtitle, without calendar dates. The instructor and Teaching Assistant share the same guide. Keep necessary day-specific materials, preparation, safety checks, and unusual adult assignments within the relevant daily working sections. Include compact instructional supporting notes only when useful.
+Use a centered day/lesson title and course/week subtitle, without calendar dates. The instructor and Teaching Assistant share the same guide. Keep necessary day-specific materials, preparation, safety checks, and unusual adult assignments within the relevant daily working sections. Include day-specific recipe/build/task/SOP references where they are used. Keep the first student move, start/authorization decision and stop rule on the primary page, with a clear pointer to any continuation.
 
-For Prototype E, the teaching-guide hierarchy overrides the general default sizes above: **20 pt title, 13 pt blue section headings, 12 pt body/subtitle, and 11 pt supporting notes**. Use Arial, US Letter portrait, and 0.5-inch margins. Fill each page's printable area with balanced spacing and readable type; increase spacing or type on shorter pages as useful. Keep every day on its own page using explicit page breaks, retain note-writing space, and inspect the rendered pages for overflow or accidental blank pages. Tighten wording and reference governing sources for detail instead of shrinking body text or dropping essential instruction/safety.
+For Prototype E, the teaching-guide hierarchy overrides the general default sizes above: **20 pt title, 13 pt blue section headings, 12 pt body/subtitle, and 11 pt supporting notes**. Use Arial, US Letter portrait, and 0.5-inch margins. Fill each page's printable area with balanced spacing and readable type; increase spacing or type on shorter pages as useful. Begin every actual instructional day with an explicit page break and label any continuation. Retain useful note-writing space and inspect every rendered page. Tighten wording and reference governing sources for detail instead of shrinking body text or dropping essential instruction/safety.
 
 Follow the [Weekly Teaching Guide Standard](Daily_Teaching_Guide_Standard.md) and [template](../06_Templates/Daily_Teaching_Guide_Template.md) for the complete structure.
 

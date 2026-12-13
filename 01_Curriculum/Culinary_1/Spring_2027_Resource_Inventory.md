@@ -4,7 +4,7 @@ Generated November 3, 2026 from the adopted [spring map](Spring_2027_Semester_Ma
 
 ## Teacher resources
 
-- 18 Prototype E weekly guides: weekly overview plus each actual instructional day, with Core/Flexible Learning, recipe-to-action checks, observable individual evidence, clean stops and continuation notes.
+- 18 Prototype E weekly guides: weekly overview plus a working page start for each actual instructional day, with Core/Flexible Learning, recipe-to-action checks, observable individual evidence, clean stops and continuation notes.
 - Spring plan/calendar, resource and lesson-recipe index, complete recipe source/review record, April 29 meal work plan, and May 17–27 year-end reflection/breakdown/makeup plan.
 
 ## Reusable student references
@@ -47,4 +47,4 @@ Week 4 rehearsals and Week 14 Chopped may be recipe-free; actual food/drink buil
 
 ## Review and publication
 
-Delivery files are instructor-review drafts. Do not record instructor acceptance, actual teaching or kitchen trials without evidence. Layout checks occur in the artifact workflow; acceptance/publication follows the [Artifact Publishing Workflow](../../09_Workflows/Artifact_Publishing_Workflow.md). This source record introduces no grading, disciplinary, safety or equipment-authorization policy.
+The instructor approved the revised Prototype E format using the Culinary 1 Week 1 example on December 13. The [canonical Week 1 guide](Week_01_2026/Culinary_1_Week_1_Teaching_Guide.md#spring-week-1-operational-example) records its operational example. Confirm actual cooking-block length and working griddle capacity before using it. Review individual delivery files before classroom or Drive publication. Do not record instructor acceptance, actual teaching or kitchen trials without evidence. Layout checks occur in the artifact workflow; acceptance/publication follows the [Artifact Publishing Workflow](../../09_Workflows/Artifact_Publishing_Workflow.md). This source record introduces no grading, disciplinary, safety or equipment-authorization policy.
